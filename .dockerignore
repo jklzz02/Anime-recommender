@@ -1,5 +1,10 @@
 .env
+sample.env
 .venv
 .git
-__pycache__
+.gitignore
 *.pem
+*.MD
+.python-version
+__pycache__
+data/*
